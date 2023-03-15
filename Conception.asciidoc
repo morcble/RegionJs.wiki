@@ -11,6 +11,7 @@
 (10) Common component warehouse. You can share your components online and reference the components shared by others online in the system.
 (11) Optional supporting back-end single service, micro-service, saas service and other service suites.
 (12) Optional supporting code generation tools and automatic deployment tools.
+
 2. All pages in the system are components or composed of components
 Any complex page can be built from limited components.
 Each component uses '.rs' as the source file suffix.
