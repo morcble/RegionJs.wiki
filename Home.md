@@ -25,6 +25,7 @@
 (12) Optional supporting code generation tools and automatic deployment tools.
 
 
+
 2. All pages in the system are components or composed of components
 
 Any complex page can be built from limited components.
