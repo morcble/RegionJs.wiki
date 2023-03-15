@@ -1,4 +1,4 @@
-1. This is a lightweight javascript framework for web application.
+1.This is a lightweight javascript framework for web application.
 
 (1) No complex markup and syntax.
 
