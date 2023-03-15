@@ -1,2 +1,2 @@
-Are you looking for an efficient javascript framework for web application? 
-This will be your choice! Enjoy it!
+Are you looking for an more efficient javascript framework for web application? 
+This would be your choice! Enjoy it!
